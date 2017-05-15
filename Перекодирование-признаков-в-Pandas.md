@@ -1,0 +1,1 @@
+    df.Sex=df.Sex.map({'M' : 1, 'F' : -1, 'I':0})
