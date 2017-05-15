@@ -1,4 +1,4 @@
-    `data.drop(['Контрагент'], axis=1, inplace=True)`
+    data.drop(['Контрагент'], axis=1, inplace=True)
 
 Контрагент - имя колонки
 axis=1 - по колонкам, а не по строчкам
