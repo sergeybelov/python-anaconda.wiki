@@ -1,1 +1,1 @@
-`data.drop(['Контрагент'], axis=1, inplace=True)`
+    `data.drop(['Контрагент'], axis=1, inplace=True)`
